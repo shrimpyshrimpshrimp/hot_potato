@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+
+# videos are over GitHub's 100 MB limit
+*.MOV
+
+# LC Lab Stream files from class
+web/
+receiver.py
