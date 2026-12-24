@@ -1,9 +1,9 @@
 .DS_Store
 __pycache__/
 
-# videos are over GitHub's 100 MB limit
+# videos used to check data
 *.MOV
 
-# LC Lab Stream files from class
+# LC Lab Stream files since they're not my license
 web/
 receiver.py
